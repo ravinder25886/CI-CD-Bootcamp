@@ -1,0 +1,6 @@
+@AspNetCore8.CICD.BootcampApp_HostAddress = http://localhost:5179
+
+GET {{AspNetCore8.CICD.BootcampApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
